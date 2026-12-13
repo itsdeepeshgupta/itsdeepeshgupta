@@ -30,8 +30,8 @@
 <table align="center">
   <tr>
     <td align="center" width="25%"><h2>60+</h2>microservices managed on AKS</td>
+    <td align="center" width="25%"><h2>4×</h2>certified: AZ-104, AZ-400, AZ-305 &amp; GH-600</td>
     <td align="center" width="25%"><h2>50%</h2>faster incident response with Prometheus &amp; Grafana</td>
-    <td align="center" width="25%"><h2>500+</h2>pull requests reviewed and merged as a GSSoC mentor</td>
     <td align="center" width="25%"><h2>#2</h2>of 500+ mentors in GSSoC 2024</td>
   </tr>
 </table>
