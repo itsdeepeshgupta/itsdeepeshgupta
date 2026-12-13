@@ -49,6 +49,7 @@
 - **Microsoft Certified:** Azure Solutions Architect Expert (AZ-305)
 - **Microsoft Certified:** DevOps Engineer Expert (AZ-400)
 - **Microsoft Certified:** Azure Administrator Associate (AZ-104)
+- **GitHub Certified:** Agentic AI Developer (GH-600)
 
 ## 🧰 Toolbox
 
@@ -57,9 +58,8 @@
   <br />
   <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,dynamodb&theme=dark" alt="Cloud and infrastructure" />
   <br />
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,prometheus,grafana&theme=dark" alt="CI/CD and observability" />
+  <img src="assets/toolbox-cicd.svg" alt="GitHub Actions, Jenkins, Azure DevOps, Prometheus, Grafana" />
   <br /><br />
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge" alt="Azure DevOps" />
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge" alt="SonarQube" />
   <img src="https://img.shields.io/badge/Bedrock%20AgentCore-FF9900?style=for-the-badge" alt="Amazon Bedrock AgentCore" />
