@@ -46,10 +46,32 @@
 
 ## 🏆 Certifications
 
-- **Microsoft Certified:** Azure Solutions Architect Expert (AZ-305)
-- **Microsoft Certified:** DevOps Engineer Expert (AZ-400)
-- **Microsoft Certified:** Azure Administrator Associate (AZ-104)
-- **GitHub Certified:** Agentic AI Developer (GH-600)
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/FF9DE54CDA875033"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg" width="90" height="90" alt="Azure Solutions Architect Expert badge" /></a><br />
+      <b>Azure Solutions<br />Architect Expert</b><br /><sub>AZ-305</sub><br /><br />
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/FF9DE54CDA875033"><img src="https://img.shields.io/badge/Verify-Microsoft%20Learn-0078D4?style=for-the-badge" alt="Verify AZ-305" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/3E406F07EE163C91"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg" width="90" height="90" alt="DevOps Engineer Expert badge" /></a><br />
+      <b>DevOps<br />Engineer Expert</b><br /><sub>AZ-400</sub><br /><br />
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/3E406F07EE163C91"><img src="https://img.shields.io/badge/Verify-Microsoft%20Learn-0078D4?style=for-the-badge" alt="Verify AZ-400" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/1079A042347D63B0"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="90" height="90" alt="Azure Administrator Associate badge" /></a><br />
+      <b>Azure Administrator<br />Associate</b><br /><sub>AZ-104</sub><br /><br />
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/1079A042347D63B0"><img src="https://img.shields.io/badge/Verify-Microsoft%20Learn-0078D4?style=for-the-badge" alt="Verify AZ-104" /></a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/9010C5C928FE7EB4"><img src="https://learn.microsoft.com/en-us/credentials/images/badges/github-agentic-ai-developer.svg" width="90" height="90" alt="GitHub Certified: Agentic AI Developer badge" /></a><br />
+      <b>GitHub Agentic<br />AI Developer</b><br /><sub>GH-600</sub><br /><br />
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/itsdeepeshgupta/9010C5C928FE7EB4"><img src="https://img.shields.io/badge/Verify-Microsoft%20Learn-0078D4?style=for-the-badge" alt="Verify GH-600" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://learn.microsoft.com/en-us/users/itsdeepeshgupta/"><img src="https://img.shields.io/badge/All%20credentials-Microsoft%20Learn%20profile-0078D4?style=for-the-badge" alt="Microsoft Learn profile" /></a></p>
 
 ## 🧰 Toolbox
 
